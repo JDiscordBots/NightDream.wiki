@@ -10,6 +10,9 @@ The first Discord-based discord.bio UI in Java
 **dice**
 Shows a random number from one to a given number
 
+**github**
+Displays information about a repository, user or organization
+
 **mvn**
 Allows you to view info about a maven artifact
 
