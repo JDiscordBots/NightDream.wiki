@@ -3,7 +3,9 @@
 [Support Server Invite](https://discordapp.com/invite/KjMsK5G)
 (Both Nightdream and Daydream)
 
-[Nightdream JAR](https://github.com/byNoobiYT/NightDream/wiki/NightDream.jar)
+[NightDream JAR (github)](https://github.com/byNoobiYT/NightDream/wiki/NightDream.jar)
+
+[NightDream JAR (jitpack)](https://jitpack.io/com/github/JDiscordBots/NightDream/master-SNAPSHOT/NightDream-master-SNAPSHOT.jar)
 
 [Daydream](https://git.geist.ga/infi/daydream)
 
