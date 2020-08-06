@@ -93,6 +93,9 @@ Displays the Support Server invite and an invite link for the Bot
 **ping**
 Displays the Bot ping and latency
 
+**privacy**
+Displays the [privacy policy](https://github.com/JDiscordBots/NightDream/blob/master/privacy-policy.md)
+
 **seval**
 Evaluates Code using beanshell, but silently
 
